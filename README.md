@@ -94,8 +94,8 @@ Cada pieza está en la plantilla porque su ausencia rompía algo en las
 aplicaciones reales. El código de cada archivo explica el porqué.
 
 - **Ventana sin decoración con barra propia**: `WindowAppLayout.vue` recibe el
-  contenido en un `slot` y la capability `default.json` habilita mover y
-  redimensionar.
+  contenido en un `slot` y la capability `default.json` habilita arrastrar,
+  maximizar, minimizar y cerrar.
 - **Idioma de la sesión**: `src-tauri/src/locales.rs` resuelve el idioma y la
   ruta de los catálogos; los textos viven en `locales/{es,en}.yml`.
 - **Textos traducidos**: `t()` no interpola, por eso existe
